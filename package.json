@@ -1,1 +1,0 @@
-{"name":"entishar-accounting","version":"1.0.0","private":true,"description":"Entishar accounting app","scripts":{"build":"npx cap sync android"},"dependencies":{"@capacitor/android":"^7.4.3","@capacitor/core":"^7.4.3"},"devDependencies":{"@capacitor/cli":"^7.4.3"}}
